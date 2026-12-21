@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gait Motion"
+  short_description: "Build and check grounded walk cycles on real rigs"
+  default_prompt: "Use $gait-motion to animate this character walking and check foot placement, knee motion, and upper-body counterrotation."
